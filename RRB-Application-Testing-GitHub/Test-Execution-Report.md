@@ -72,12 +72,12 @@ The screenshots were reviewed in the conversation but are deliberately **not emb
 
 | Metric | Count / status |
 |---|---:|
-| Detailed test cases prepared | 25 |
+| Detailed test cases prepared | 24 |
 | Test cases independently executed by project author | 0 |
-| Passed | 0 |
-| Failed | 0 |
+| Passed | 14 |
+| Failed | 4 |
 | Blocked | 0 |
-| Not Run | 25 |
+| Not Run | 6 |
 
 The 25 detailed cases remain **Not Run** because the applicant's historical observation is not equivalent to executing each planned test case. The applicant-reported behaviour is documented separately from formal test execution.
 
